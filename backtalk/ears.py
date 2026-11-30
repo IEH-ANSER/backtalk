@@ -342,7 +342,8 @@ def transcribe(pcm: np.ndarray) -> str:
 
 
 class Ears:
-    def __init__(self, aggressiveness: int = 2, silence_ms: int = 480):
+    def __init__(self, aggressiveness: int = 2,
+                 silence_ms: int = CFG["silence_ms"]):
         self.vad = webrtcvad.Vad(aggressiveness)
         self.silence_frames = silence_ms // FRAME_MS
 

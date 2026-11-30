@@ -196,6 +196,10 @@ DEFAULTS = {
     # a dead line. The bundled one ships in assets/; a relative path
     # resolves against this repo. Set "" to think in silence.
     "thinking_sound": "assets/thinking.wav",
+    # Open-mic VAD endpointing: how long a trailing quiet has to run
+    # before an utterance is considered finished. Raise this if the
+    # agent jumps in while you're still mid-thought between phrases.
+    "silence_ms": 480,
     # Spoken lines. {name} is replaced with "name" above.
     "greeting": "Voice line online. Hold {ptt_key} and talk to me.",
     # Spoken instead of "greeting" when mic_mode is "open", where telling
